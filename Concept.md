@@ -6,7 +6,7 @@ A library is composed of one or more **file stores**, each associated with a **s
 
 * **Entity Directory:** Associates each **scoped entity** to its own directory. The structure and contents within each directory are fully determined by the caller.
 * **Entity File:** Associates each **scoped entity** to a single file, identified by the entity's name and a fixed file extension. The store **enforces a specific extension** but not the actual content type. Ensuring correctness is the caller's responsibility.
-* **Raw:** An unrestricted storage store with no entity association or naming constraints.
+* **Raw:** An unrestricted file store with no entity association or naming constraints.
 
 Each manager is initialized with two default special storage stores: **isolation** (with **Private policy**) and **tmp** (with **Discard
 policy**), not accessible like other stores.
