@@ -1,0 +1,6 @@
+* [Home](/anisekai-project/sanctum/wiki)
+* [Why ?](/anisekai-project/sanctum/wiki/Why-%3F)
+* [Concept](/anisekai-project/sanctum/wiki/Concept)
+  * [🗂️ File Stores](/anisekai-project/sanctum/wiki/Concept#%EF%B8%8F-file-stores)
+  * [🧩 Store Policies](/anisekai-project/sanctum/wiki/Concept#-store-policies)
+  * [🔒 Isolated Session](/anisekai-project/sanctum/wiki/Concept#-isolated-session)
