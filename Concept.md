@@ -8,7 +8,7 @@ A library is composed of one or more **file stores**, each associated with a **s
 * **Entity File:** Associates each **scoped entity** to a single file, identified by the entity's name and a fixed file extension. The store **enforces a specific extension** but not the actual content type. Ensuring correctness is the caller's responsibility.
 * **Raw:** An unrestricted file store with no entity association or naming constraints.
 
-Each manager is initialized with two default special storage stores: **isolation** (with **Private policy**) and **tmp** (with **Discard
+Each manager is initialized with two default special file stores: **isolation** (with **Private policy**) and **tmp** (with **Discard
 policy**), not accessible like other stores.
 
 ### 🧩 Store Policies
@@ -28,7 +28,7 @@ All write operations must first go through an **isolated session**. These are te
 
 An **access scope** consists of:
 
-* The **entity-aware storage store** targeted
+* The **entity-aware file store** targeted
 * The specific **scoped entity** involved
 
 An access scope can only be held by **one session at a time**, preventing conflicts. You can acquire more scopes after context creation if
