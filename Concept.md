@@ -1,6 +1,6 @@
 To better understand how **Sanctum** is working, there are few key concepts to know about.
 
-### 🗂️ File Stores
+# 🗂️ File Stores
 
 A library is composed of one or more **file stores**, each associated with a **store policy**. A store represents data folder within the library. There are three types of file stores:
 
@@ -11,7 +11,7 @@ A library is composed of one or more **file stores**, each associated with a **s
 Each manager is initialized with two default special file stores: **isolation** (with **Private policy**) and **tmp** (with **Discard
 policy**), not accessible like other stores.
 
-### 🧩 Store Policies
+# 🧩 Store Policies
 
 Each file store must be bound to a **store policy**, which governs how it behaves during context isolation and commit operations:
 
@@ -22,7 +22,7 @@ Each file store must be bound to a **store policy**, which governs how it behave
 
 **Raw** stores **cannot** use the **Overwrite** or **Full Swap** policies. Since **raw** has no scoping, overlaps are impossible to resolve reliably.
 
-### 🔒 Isolated Session
+# 🔒 Isolated Session
 
 All write operations must first go through an **isolated session**. These are temporary, sandboxed environments for staging file operations before committing them to the main library. To create an isolated session, you must request the required **access scopes**.
 
