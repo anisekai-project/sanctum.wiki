@@ -1,12 +1,12 @@
-At first, I just wanted my folders to be organized in a way that was **enforced by code**, not by sheer discipline and the hope I’d remember
-my own naming rules. But that alone wasn’t enough to push me into building a whole damn system. I didn’t start this project just to make
+At first, I just wanted my folders to be organized in a way that was **enforced by code**, not by sheer discipline and the hope I'd remember
+my own naming rules. But that alone wasn't enough to push me into building a whole damn system. I didn't start this project just to make
 file access prettier. What really lit the fire ?
 
 I needed to **externalize media processing to separate services**, each running custom task logic. File transfer had to happen over HTTP —
 but that meant I absolutely needed a way to **isolate incoming data**, keep it **scoped**, and protect the main library from **accidental or
 partial writes**.
 
-That’s where **isolated contexts** came in.
+That's where **isolated sessions** came in.
 
 Every task gets its **own isolated storage context** — think of it as a temporary, scoped workspace with explicitly granted access. Each
 context has a name (basically a directory), so external tools can safely write into it. Once the task is done, the context is **committed**
